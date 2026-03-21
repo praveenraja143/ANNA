@@ -168,3 +168,14 @@ violations {
 2026-03-21 01:15:33.535 | INFO     | main:startup_event:82 - 📖 API Docs: http://localhost:8000/docs
 2026-03-21 01:15:33.536 | INFO     | main:startup_event:83 - ============================================================
 2026-03-21 01:15:33.536 | SUCCESS  | main:startup_event:84 - ✅ ANNA is ALIVE! Sollunga boss! 😎
+2026-03-21 01:16:42.328 | INFO     | main:startup_event:77 - ============================================================
+2026-03-21 01:16:42.330 | INFO     | main:startup_event:78 - 🤖 A.N.N.A. — Advanced Neural Network Assistant
+2026-03-21 01:16:42.331 | INFO     | main:startup_event:79 - ============================================================
+2026-03-21 01:16:42.331 | INFO     | main:startup_event:80 - 📡 Server starting on http://0.0.0.0:8000
+2026-03-21 01:16:42.332 | INFO     | main:startup_event:81 - 🧠 LLM Model: gemini-1.5-flash-latest
+2026-03-21 01:16:42.332 | INFO     | main:startup_event:82 - 📖 API Docs: http://localhost:8000/docs
+2026-03-21 01:16:42.333 | INFO     | main:startup_event:83 - ============================================================
+2026-03-21 01:16:42.333 | SUCCESS  | main:startup_event:84 - ✅ ANNA is ALIVE! Sollunga boss! 😎
+2026-03-21 01:16:45.690 | INFO     | api.chat:send_message:45 - 🎤 User: ok va
+2026-03-21 01:16:45.691 | INFO     | api.chat:send_message:49 - 🎯 Intent: chat (confidence: 0.1)
+2026-03-21 01:16:46.141 | ERROR    | ai.llm_engine:generate_response:116 - ❌ LLM Error: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
