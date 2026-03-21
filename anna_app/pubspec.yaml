@@ -1,0 +1,41 @@
+name: anna_app
+description: "🤖 A.N.N.A. — Advanced Neural Network Assistant. Your personal AI assistant, like J.A.R.V.I.S.!"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # UI & Design
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.2
+  shimmer: ^3.0.0
+  animated_text_kit: ^4.2.2
+
+  # State Management
+  provider: ^6.1.2
+
+  # Network
+  http: ^1.3.0
+  web_socket_channel: ^3.0.2
+
+  # Storage
+  shared_preferences: ^2.3.5
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
